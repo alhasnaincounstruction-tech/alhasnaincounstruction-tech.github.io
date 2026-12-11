@@ -2,81 +2,82 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Al-Hasnain Construction</title>
-<meta name="description" content="Al-Hasnain Construction — Lahore, Pakistan. Construction services and digital products, including mobile apps and games.">
+<title>Al-Hasnain Games – Mobile Games</title>
+<meta name="description" content="Al-Hasnain Games makes fun, casual mobile games for Android and iOS.">
+<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:#1d2433;line-height:1.6;background:#fff}
-a{color:#c8551b;text-decoration:none}
-header{background:#1d2433;color:#fff;padding:18px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}
-header .logo{font-weight:800;letter-spacing:1px;font-size:1.15rem}
-header .logo span{color:#f08a4b}
-nav a{color:#dfe4ee;margin-left:22px;font-size:.95rem}
-.hero{background:linear-gradient(135deg,#1d2433,#2f3a52);color:#fff;padding:90px 6% 80px}
-.hero h1{font-size:2.4rem;line-height:1.2;max-width:720px}
-.hero p{margin-top:16px;max-width:620px;color:#cfd6e4;font-size:1.1rem}
-.btn{display:inline-block;margin-top:28px;background:#f08a4b;color:#fff;padding:12px 26px;border-radius:6px;font-weight:600}
-section{padding:70px 6%}
-section h2{font-size:1.8rem;margin-bottom:10px}
-.sub{color:#5b6477;margin-bottom:34px;max-width:680px}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:22px}
-.card{border:1px solid #e4e8f0;border-radius:10px;padding:26px}
-.card h3{margin-bottom:8px;font-size:1.1rem}
-.card p{color:#5b6477;font-size:.95rem}
-.alt{background:#f5f7fb}
-.contact p{margin-bottom:8px}
-footer{background:#1d2433;color:#aab3c5;padding:28px 6%;font-size:.9rem;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
-footer a{color:#dfe4ee}
-@media(max-width:600px){.hero h1{font-size:1.8rem}nav a{margin:0 14px 0 0}}
+body{font-family:Inter,system-ui,sans-serif;background:#0e0b1f;color:#e9e6ff;line-height:1.6}
+a{color:#ffd23f;text-decoration:none}
+h1,h2,h3,.logo{font-family:Fredoka,Inter,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(14,11,31,.85);backdrop-filter:blur(8px);padding:16px 6%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;border-bottom:1px solid #251f45}
+.logo{font-size:1.5rem;font-weight:700;color:#fff}.logo span{color:#ffd23f}
+nav a{color:#c9c3f0;margin-left:24px;font-weight:600}nav a:hover{color:#ffd23f}
+.hero{padding:110px 6% 100px;text-align:center;background:radial-gradient(circle at 20% 20%,#5b2cff55,transparent 45%),radial-gradient(circle at 80% 60%,#ff3d7f44,transparent 45%)}
+.hero h1{font-size:3.2rem;line-height:1.1;color:#fff}
+.hero h1 span{color:#ffd23f}
+.hero p{margin:20px auto 0;max-width:620px;color:#b9b2e6;font-size:1.15rem}
+.btn{display:inline-block;margin-top:32px;background:#ffd23f;color:#1b1433;padding:14px 32px;border-radius:999px;font-weight:700;box-shadow:0 6px 0 #c99a00}
+.btn:hover{transform:translateY(-2px)}
+section{padding:80px 6%}
+section h2{font-size:2.2rem;color:#fff;margin-bottom:8px}
+.sub{color:#a59ed6;margin-bottom:36px;max-width:640px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:24px}
+.game{background:#1a1535;border:1px solid #2c2556;border-radius:20px;overflow:hidden;transition:.2s}
+.game:hover{transform:translateY(-4px);border-color:#5b2cff}
+.thumb{height:160px;display:flex;align-items:center;justify-content:center;font-size:3.5rem;background:linear-gradient(135deg,#5b2cff,#ff3d7f)}
+.game .body{padding:20px}
+.game h3{color:#fff;font-size:1.3rem}
+.game p{color:#a59ed6;font-size:.95rem;margin:6px 0 14px}
+.tag{display:inline-block;font-size:.8rem;background:#2c2556;color:#ffd23f;padding:4px 12px;border-radius:999px}
+.feats{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px}
+.feat{background:#15112b;border-radius:16px;padding:24px}
+.feat b{display:block;font-size:2rem;margin-bottom:6px}
+.feat h3{color:#fff;margin-bottom:6px}.feat p{color:#a59ed6;font-size:.95rem}
+.contact{text-align:center}
+footer{border-top:1px solid #251f45;padding:28px 6%;font-size:.9rem;color:#8a83b8;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
+@media(max-width:600px){.hero h1{font-size:2.2rem}nav a{margin:0 14px 0 0}}
 </style>
 </head>
 <body>
 <header>
-  <div class="logo">Al-Hasnain <span>Construction</span></div>
-  <nav><a href="#about">About</a><a href="#services">Services</a><a href="#apps">Apps &amp; Games</a><a href="#contact">Contact</a></nav>
+  <div class="logo">Al-Hasnain <span>Games</span></div>
+  <nav><a href="#games">Games</a><a href="#about">About</a><a href="#contact">Contact</a></nav>
 </header>
 
 <div class="hero">
-  <h1>Building with quality, from foundations to digital products.</h1>
-  <p>Al-Hasnain Construction is a Lahore-based company delivering construction services and developing digital products, including mobile apps and games.</p>
-  <a class="btn" href="#contact">Get in touch</a>
+  <h1>Small games.<br><span>Big fun.</span></h1>
+  <p>We make bite-sized, easy-to-play mobile games for Android and iOS — quick to learn, hard to put down.</p>
+  <a class="btn" href="#games">Play our games</a>
 </div>
 
-<section id="about">
+<section id="games">
+  <h2>Our Games</h2>
+  <p class="sub">New titles are on the way. Follow along — more games launching soon.</p>
+  <div class="grid">
+    <div class="game"><div class="thumb">🚌</div><div class="body"><h3>Bus Game</h3><p>A fun casual driving and puzzle game. Coming soon to Google Play.</p><span class="tag">Coming soon</span></div></div>
+    <div class="game"><div class="thumb">🎮</div><div class="body"><h3>Next Title</h3><p>Our next game is in development. Stay tuned.</p><span class="tag">In development</span></div></div>
+  </div>
+</section>
+
+<section id="about" style="background:#120e26">
   <h2>About Us</h2>
-  <p class="sub">Al-Hasnain Construction is a registered business in Pakistan (D-U-N-S® 75-390-6423). We focus on reliable work, honest pricing and long-term relationships with our clients. Alongside our construction work, our digital division develops and publishes mobile apps and games.</p>
-</section>
-
-<section id="services" class="alt">
-  <h2>Our Services</h2>
-  <p class="sub">What we do.</p>
-  <div class="grid">
-    <div class="card"><h3>Construction</h3><p>Residential and commercial construction projects, managed from planning to handover.</p></div>
-    <div class="card"><h3>Renovation</h3><p>Upgrades, repairs and finishing work for homes and businesses.</p></div>
-    <div class="card"><h3>Apps &amp; Games</h3><p>Design, development and publishing of mobile apps and casual games for Android and iOS.</p></div>
+  <p class="sub">Al-Hasnain Games is the game publishing division of Al-Hasnain Construction, based in Lahore, Pakistan. We're a small team that designs, builds and publishes casual mobile games for players everywhere.</p>
+  <div class="feats">
+    <div class="feat"><b>⚡</b><h3>Quick to play</h3><p>Short sessions, simple controls, instant fun.</p></div>
+    <div class="feat"><b>🎨</b><h3>Made with care</h3><p>Polished visuals and smooth gameplay on every device.</p></div>
+    <div class="feat"><b>📱</b><h3>Android &amp; iOS</h3><p>Available on Google Play and the App Store.</p></div>
   </div>
 </section>
 
-<section id="apps">
-  <h2>Apps &amp; Games</h2>
-  <p class="sub">Our digital division builds and publishes mobile apps and games on Google Play and the App Store. Our first titles are coming soon.</p>
-  <div class="grid">
-    <div class="card"><h3>Coming soon</h3><p>Our first mobile game is in development. Check back here for launch updates.</p></div>
-  </div>
-  <p style="margin-top:22px"><a href="privacy-policy.html">Apps &amp; Games Privacy Policy →</a></p>
-</section>
-
-<section id="contact" class="alt contact">
+<section id="contact" class="contact">
   <h2>Contact</h2>
-  <p class="sub">We'd love to hear from you.</p>
-  <p><strong>Company:</strong> Al-Hasnain Construction</p>
-  <p><strong>Address:</strong> [BUSINESS ADDRESS AS ON D-U-N-S], Lahore, Pakistan</p>
-  <p><strong>Phone:</strong> <a href="tel:+923157560083">+92 315 7560083</a></p>
-  <p><strong>Email:</strong> <a href="mailto:contact@al-hasnainconstruction.com">contact@al-hasnainconstruction.com</a></p>
+  <p class="sub" style="margin:0 auto 20px">Questions, feedback or business inquiries? We'd love to hear from you.</p>
+  <a class="btn" href="mailto:contact@al-hasnainconstruction.com">contact@al-hasnainconstruction.com</a>
 </section>
 
 <footer>
-  <div>© 2026 Al-Hasnain Construction. All rights reserved.</div>
+  <div>© 2026 Al-Hasnain Construction. All rights reserved. · Lahore, Pakistan</div>
   <div><a href="privacy-policy.html">Privacy Policy</a></div>
 </footer>
 </body>
